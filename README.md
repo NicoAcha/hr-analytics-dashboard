@@ -59,6 +59,17 @@ HiPo en Riesgo = CALCULATE(DISTINCTCOUNT(Fact_Personal[Employee ID]), (Dim_Emplo
 - DAX
 - dbdiagram.io (modelado)
 
+## Vista previa del tablero
+
+### Resumen ejecutivo
+![Resumen ejecutivo](RRHH_Tablero_Control_NicolasAcha_pages-to-jpg-0001.jpg)
+
+### Rotación y Pay Gap
+![Rotación y Pay Gap](RRHH_Tablero_Control_NicolasAcha_pages-to-jpg-0002.jpg)
+
+### Talento en riesgo
+![Talento en riesgo](RRHH_Tablero_Control_NicolasAcha_pages-to-jpg-0003.jpg)
+
 ## Nota sobre el dataset
 
 El dataset contiene registros históricos por empleado — algunos colaboradores tienen múltiples registros con distintos estados a lo largo del tiempo. Las medidas fueron definidas usando `ISBLANK(LeaveDate)` para activos y `NOT(ISBLANK(LeaveDate))` para bajas, criterio más robusto que filtrar por campo de estado.
